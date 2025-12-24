@@ -1,3 +1,17 @@
-## Add Remedy / Future Enhancements
+# DAA – Merge Sort Project
 
-Although this project successfully implements the Merge Sort algorithm, it can be further improved by adding detailed inline comments and documentation to explain each step of the divide-and-conquer process. Including a clear explanation of time and space complexity within the project will strengthen its academic value. Additional test cases such as large input sizes, edge cases, and duplicate elements can be incorporated to ensure robustness. The project can also be enhanced by comparing Merge Sort with other sorting algorithms and by adding a simple visualization to demonstrate the splitting and merging process, making it more interactive and easier to understand.
+This project demonstrates the implementation of the Merge Sort algorithm as part of the Design and Analysis of Algorithms (DAA) subject.
+
+## Features
+- Implementation of Merge Sort using divide and conquer technique
+- Recursive approach for sorting
+- Handles different input cases such as unsorted and sorted arrays
+- Academic and beginner-friendly implementation
+
+## Technologies Used
+- Programming language used in the project
+- Design and Analysis of Algorithms (DAA) concepts
+- Recursion and divide-and-conquer strategy
+
+## Why This Project?
+This project helped me understand how the Merge Sort algorithm works internally, including recursive splitting and merging. It strengthened my understanding of algorithm efficiency, time complexity, and practical implementation of DAA concepts.
