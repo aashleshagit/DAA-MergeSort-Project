@@ -1,0 +1,3 @@
+## Add Remedy / Future Enhancements
+
+Although this project successfully implements the Merge Sort algorithm, it can be further improved by adding detailed inline comments and documentation to explain each step of the divide-and-conquer process. Including a clear explanation of time and space complexity within the project will strengthen its academic value. Additional test cases such as large input sizes, edge cases, and duplicate elements can be incorporated to ensure robustness. The project can also be enhanced by comparing Merge Sort with other sorting algorithms and by adding a simple visualization to demonstrate the splitting and merging process, making it more interactive and easier to understand.
